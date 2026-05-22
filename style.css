@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.portfolio{
+    float: left;
+    width: calc( ( 100% - 50px ) / 3 );
+    margin-right: 25px;
+}
+img{
+    width: 100%;
+    display: block;
+}
+
+.last-item{
+    margin-right: 0;
+}
+
+.portfolio-section{
+    padding: 50px 120px;
+    text-align: center;
+    background-color:rgb(244, 244, 244)
+}
+
+#space{
+    margin-bottom: 50px;
+    margin-top: 15px;
+}
+
+p{
+    color:dimgray;
+}
+
+.clearfix{
+    clear: both;
+}
+
